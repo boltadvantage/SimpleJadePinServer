@@ -8,6 +8,41 @@ air-gapped way — no USB, no Bluetooth, no network. USB and Bluetooth unlock vi
 Blockstream Green are equally supported, including configuring the oracle over
 a USB cable when a camera is not an option.
 
+---
+
+## Consider the Blockstream App first
+
+Blockstream's [desktop app](https://blockstream.com/app/) gained air-gapped QR
+support in **version 3.5.0**. A **Jade Plus** can now be paired, unlocked and
+used entirely over QR codes — PIN unlock, wallet import, address checks and
+signing — with the device never touching your computer.
+
+**If you have a Jade Plus, use that instead of this project.** It is official,
+actively maintained, supported by the people who make the hardware, and needs no
+self-hosting, key management or backups of your own. Nothing here does anything
+it cannot.
+
+This project still has a place in a few cases:
+
+- **You have an original Jade rather than a Jade Plus.** Blockstream's
+  announcement and documentation both describe the air-gapped QR flow in terms
+  of Jade Plus. If you have an earlier device, check whether the desktop app
+  covers it before assuming.
+- **You want to run your own blind oracle.** By default Jade talks to
+  Blockstream's oracle. Blockstream
+  [documents running your own](https://help.blockstream.com/hc/en-us/articles/12800132096793-Set-up-a-personal-blind-oracle),
+  and that is what this is — no third party is involved in your PIN attempts at
+  all.
+- **The computer itself must have no internet connection.** "The device never
+  touches your computer" means the *Jade* is air-gapped; it does not say the
+  computer is offline. Blockstream's flow reaches their oracle by default.
+  Everything here runs on one machine with no network access of any kind, which
+  you can verify from the source.
+
+If none of those apply, use the Blockstream App.
+
+---
+
 > Forked from [SimpleJadePinServer](https://github.com/Filiprogrammer/SimpleJadePinServer)
 > by [Filiprogrammer](https://github.com/Filiprogrammer). The blind-oracle
 > protocol implementation remains substantially theirs; this fork adds desktop
