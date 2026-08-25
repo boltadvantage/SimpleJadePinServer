@@ -2,11 +2,12 @@
 
 ## Unreleased
 
-- **Recommend the Blockstream App.** Blockstream's own app now supports
-  air-gapped Jade use over QR codes, including QR PIN unlock. For most people
-  that is the better choice, and both the README and the app itself now say so.
-  This project remains useful when you want the blind oracle entirely under
-  your own control, or on a machine with no internet connection at all.
+- **Recommend the Blockstream App.** Blockstream's desktop app gained
+  air-gapped QR support in version 3.5.0: a Jade Plus can be paired, unlocked
+  and used entirely over QR codes. For Jade Plus owners that is the better
+  choice, and both the README and the app itself now say so. This project
+  remains useful for an original Jade, for running the blind oracle entirely
+  under your own control, or on a computer with no internet connection.
 
 ## 1.0.1
 
