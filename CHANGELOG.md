@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- **Recommend the Blockstream App.** Blockstream's own app now supports
+  air-gapped Jade use over QR codes, including QR PIN unlock. For most people
+  that is the better choice, and both the README and the app itself now say so.
+  This project remains useful when you want the blind oracle entirely under
+  your own control, or on a machine with no internet connection at all.
+
 ## 1.0.1
 
 Fixes USB and Bluetooth unlock, which did not work in 1.0.0.

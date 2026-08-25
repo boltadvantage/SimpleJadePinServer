@@ -8,6 +8,38 @@ air-gapped way — no USB, no Bluetooth, no network. USB and Bluetooth unlock vi
 Blockstream Green are equally supported, including configuring the oracle over
 a USB cable when a camera is not an option.
 
+---
+
+## Consider the Blockstream App first
+
+Blockstream's own [Blockstream App](https://blockstream.com/app/) now supports
+air-gapped Jade use over QR codes, including QR PIN unlock. **For most people
+that is the better choice, and we recommend it over this project.** It is
+official, actively maintained, supported by the people who make the hardware,
+and needs no self-hosting, no key management and no backups of your own.
+
+It is available for iOS, Android, macOS, Windows and Linux.
+
+This project remains useful in a narrower set of cases:
+
+- **You want to run your own blind oracle.** By default Jade talks to
+  Blockstream's oracle. Blockstream
+  [documents running your own](https://help.blockstream.com/hc/en-us/articles/12800132096793-Set-up-a-personal-blind-oracle),
+  and that is what this is — the oracle stays entirely under your control, and
+  no third party is involved in your PIN attempts at all.
+- **The machine has no internet connection whatsoever.** Jade is air-gapped in
+  both approaches, but Blockstream's QR unlock is driven from a companion
+  webpage, and we have not confirmed that the companion device works with no
+  connectivity. Everything here runs on one offline machine with no network
+  access of any kind, which is verifiable from the source.
+- **Blockstream's QR PIN unlock does not cover your device.** Their
+  documentation describes it under Jade Plus QR Mode; if you have an original
+  Jade, check whether it applies to you.
+
+If none of those apply, use the Blockstream App.
+
+---
+
 > Forked from [SimpleJadePinServer](https://github.com/Filiprogrammer/SimpleJadePinServer)
 > by [Filiprogrammer](https://github.com/Filiprogrammer). The blind-oracle
 > protocol implementation remains substantially theirs; this fork adds desktop
